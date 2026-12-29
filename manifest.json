@@ -312,5 +312,21 @@
       "bytes": 304536,
       "sha256": "97545adeb50d83e981aea19039b3caf13bbba4140a69bb442722e3f2a0641150"
     }
+  },
+  "scene": {
+    "scene_atlas": {
+      "path": "scene/scene_atlas.webp",
+      "width": 2048,
+      "height": 256,
+      "bytes": 93658,
+      "sha256": "002c4d715f1a15475927e3086ea956e8934d936f07084597c5ba88acd7f16f5a"
+    },
+    "scene_emit": {
+      "path": "scene/scene_emit.webp",
+      "width": 2048,
+      "height": 256,
+      "bytes": 754,
+      "sha256": "4044a43e8e307589b0e198879f819bf9b71a5c0cce324dcc562e2b419ece7ba1"
+    }
   }
 }
