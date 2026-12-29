@@ -1,0 +1,316 @@
+{
+  "repo": "Arozen123/newland-hd2d-assets",
+  "branch": "main",
+  "sprites": {
+    "G01": {
+      "path": "sprites/G01.webp",
+      "width": 512,
+      "height": 576,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 100954,
+      "sha256": "643107a88f7ab81dd877dada6bfd83a3bb82a148d6f447cf6d3971a175365598"
+    },
+    "M01": {
+      "path": "sprites/M01.webp",
+      "width": 512,
+      "height": 576,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 68692,
+      "sha256": "958075e010b2974ea651c3cd7456ec03269c44f546c8c4d7e60850feb1a64438"
+    },
+    "M02": {
+      "path": "sprites/M02.webp",
+      "width": 512,
+      "height": 576,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 75622,
+      "sha256": "12331a7f47b55417b567e7d84fcc3900307ba0dfd7444eb8265ec29e043cec41"
+    },
+    "M03": {
+      "path": "sprites/M03.webp",
+      "width": 512,
+      "height": 576,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 82578,
+      "sha256": "ecb6cae29f1342e7eca471ea0678d869400bfe9a3354deec9461b8d65df8b8b9"
+    },
+    "M03_stuck": {
+      "path": "sprites/M03_stuck.webp",
+      "width": 512,
+      "height": 96,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 4164,
+      "sha256": "d3e9e938cf6f9c35a15b5afbc30b9c8ccf51967b3a8bb16b0f506d17b6e5d1b2"
+    },
+    "M15": {
+      "path": "sprites/M15.webp",
+      "width": 512,
+      "height": 576,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 68692,
+      "sha256": "a45316e9d01d359e94b2d07ce9f0fda2988300c97f466667eede180e22978480"
+    },
+    "N01": {
+      "path": "sprites/N01.webp",
+      "width": 512,
+      "height": 576,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 87020,
+      "sha256": "a664e63ab9e0844c9da9f3bc7f84d8282695a9e8b7404d6f665da9ea1ce66754"
+    },
+    "P_F": {
+      "path": "sprites/P_F.webp",
+      "width": 512,
+      "height": 576,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 84728,
+      "sha256": "06624f5acd1f2b016ad2582c1ff3f3932f54194a098bc5250f9fc1cd3c1a189d"
+    },
+    "P_M": {
+      "path": "sprites/P_M.webp",
+      "width": 512,
+      "height": 576,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 69208,
+      "sha256": "3be128ecb77d8e03f03deec23c4a2d8e8abcacb5c2a2add1f89df42e1c654178"
+    },
+    "V01": {
+      "path": "sprites/V01.webp",
+      "width": 512,
+      "height": 576,
+      "cell": [
+        64,
+        96
+      ],
+      "bytes": 89250,
+      "sha256": "f8673832ed66518f5f1293ceb68aa1159747f773ee355cef49f598363d3cb888"
+    }
+  },
+  "portraits": {
+    "G01_V01": {
+      "path": "portraits/G01_V01.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 115270,
+      "sha256": "28484d0f56cfe1d7a53690d9415a3e17aca74d5a514e4cb590b1f38810a54014"
+    },
+    "G01_V02": {
+      "path": "portraits/G01_V02.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 105634,
+      "sha256": "2dec48beaa676be5e21916d9f69eabfc0fd715ed16da18de8347861de93a6282"
+    },
+    "G01_V03": {
+      "path": "portraits/G01_V03.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 117758,
+      "sha256": "3ef0ccf1f8ca04293747e512eb36f6a1e4a078d3929610ba3903781661c6c42c"
+    },
+    "G01_V04": {
+      "path": "portraits/G01_V04.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 102236,
+      "sha256": "de9208fce67a714bfdc6e75454403e42da02f420da285828aeeccfe6917e81fa"
+    },
+    "M01_V01": {
+      "path": "portraits/M01_V01.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 88942,
+      "sha256": "85d16fa06460343ea2f6b8e3cd7fd98476013ae5455c4396aeee3bd8db60623a"
+    },
+    "M01_V02": {
+      "path": "portraits/M01_V02.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 96018,
+      "sha256": "de173403ce3a21dd55510923928d257146c266f19f6eddcce9b14713cf13d2c9"
+    },
+    "M01_V03": {
+      "path": "portraits/M01_V03.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 92618,
+      "sha256": "921d2ff2ddb0033d3362e385329e9e48172ca2d11f8772da1daa002c8498ca5d"
+    },
+    "M01_V04": {
+      "path": "portraits/M01_V04.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 77386,
+      "sha256": "1eb3fe1d4b3e8e2981057e6ca9ff2e9fcec193bd84a425a7f0732fe31cf15a23"
+    },
+    "M02_V01": {
+      "path": "portraits/M02_V01.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 104300,
+      "sha256": "e809af81b9eff6d110d3e666d1150892766d59cd404a1288e7652c3ebd224cf0"
+    },
+    "M02_V02": {
+      "path": "portraits/M02_V02.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 97358,
+      "sha256": "89e6f3e466955ca53df496593e6e05a662d8d8b7455f7b34f4103110e188d5f5"
+    },
+    "M02_V03": {
+      "path": "portraits/M02_V03.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 79782,
+      "sha256": "93694d94bd376f19fdb1a5707a48a9b055666bdb6e885751e926758845370a92"
+    },
+    "M02_V04": {
+      "path": "portraits/M02_V04.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 92778,
+      "sha256": "10b1bc0c619ae51ee41193122d2dd9cc69ae73b3f75e8e46a2dfd70e513eeab1"
+    },
+    "M03_V01": {
+      "path": "portraits/M03_V01.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 82844,
+      "sha256": "250ce9e032362bc37973db164100856469882e47bad5bd8dcaed0f5f8962b4e2"
+    },
+    "M03_V02": {
+      "path": "portraits/M03_V02.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 62504,
+      "sha256": "da73eed53026486f1727346dd88e3c68293f07adfa58cae3bdb7a9f1205dec13"
+    },
+    "M03_V03": {
+      "path": "portraits/M03_V03.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 98480,
+      "sha256": "08101426c06f748ab01ca0642241f024ae7a339bd546f4f834ec8a45a8e9b544"
+    },
+    "M03_V04": {
+      "path": "portraits/M03_V04.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 83840,
+      "sha256": "fbd229288202aaa777413127097a8de97b2324fe59abf9e50257f8415bc03167"
+    },
+    "M15_V01": {
+      "path": "portraits/M15_V01.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 88498,
+      "sha256": "40bef29bfae86bd89c91cd981621294f253141b4493f624d8675586ac41d6036"
+    },
+    "M15_V02": {
+      "path": "portraits/M15_V02.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 63690,
+      "sha256": "3aaade4f50388b0d18b74206b2799561740ba60a866a204c18c4497c51635a12"
+    },
+    "M15_V03": {
+      "path": "portraits/M15_V03.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 83186,
+      "sha256": "b14b252687e675e8b317598d15ad5abd93bbebf5069a503e1b1d314cf31e8f9d"
+    },
+    "M15_V04": {
+      "path": "portraits/M15_V04.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 86430,
+      "sha256": "da0e7ee66d4c3a5b6e1a4da6ddc45e98bdf747444fa28e06c2d79d933946ec75"
+    },
+    "P_F_V01": {
+      "path": "portraits/P_F_V01.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 96238,
+      "sha256": "344714838f3ea1cfcf98c62a7fbed79a41efab14083f568d0833c1550276797d"
+    },
+    "P_M_V01": {
+      "path": "portraits/P_M_V01.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 68624,
+      "sha256": "bb212c88dddf46ab8067e9ba825e05741fc2f9230d2fdca36c4907e82e88d2a0"
+    },
+    "V01_V01": {
+      "path": "portraits/V01_V01.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 110592,
+      "sha256": "6982ab386cdd47b2c7db96224f6fdbe572b63946e264cf7d8d336623be7f612d"
+    },
+    "V01_V02": {
+      "path": "portraits/V01_V02.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 124662,
+      "sha256": "678821fa2b96c8c89d5bfa3adc490086050155c4dd03ffd14099569162ebbfaf"
+    },
+    "V01_V03": {
+      "path": "portraits/V01_V03.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 63610,
+      "sha256": "939fe93747964c90e1a6b7fb5f83b880bfb253af625222aa34a31a2e1f20a4a2"
+    },
+    "V01_V04": {
+      "path": "portraits/V01_V04.webp",
+      "width": 832,
+      "height": 1216,
+      "bytes": 76262,
+      "sha256": "834adc71d5e2901a15725e72a831d668a1bdb36cb50e70bd5135c3e838987d36"
+    }
+  },
+  "maps": {
+    "port_market": {
+      "path": "maps/port_market.webp",
+      "width": 1216,
+      "height": 832,
+      "bytes": 602912,
+      "sha256": "00b744184b67257441f98b4f0efea51ecb0d520e7d5a6c93d8f99f2e756535d5"
+    },
+    "world": {
+      "path": "maps/world.webp",
+      "width": 1216,
+      "height": 832,
+      "bytes": 304536,
+      "sha256": "97545adeb50d83e981aea19039b3caf13bbba4140a69bb442722e3f2a0641150"
+    }
+  }
+}
