@@ -1,0 +1,346 @@
+{
+  "version": "0.3A",
+  "corePreload": [
+    "v03a/chars_truepixel.webp",
+    "v03a/chars_truepixel_emit.webp",
+    "v03a/attachments_16x16.webp",
+    "v03a/busts_atlas.webp",
+    "scene/scene_atlas.webp",
+    "scene/scene_emit.webp"
+  ],
+  "zoneLazy": {
+    "port_market": [
+      "v03a/citizens_paperdoll.webp",
+      "v03a/vista_silvergull.webp",
+      "v03a/cutins_atlas.webp",
+      "maps/port_market.webp"
+    ],
+    "world": [
+      "maps/world.webp"
+    ]
+  },
+  "attachments": {
+    "mug": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "tray": [
+      16,
+      0,
+      16,
+      16
+    ],
+    "whip": [
+      32,
+      0,
+      16,
+      16
+    ],
+    "lantern": [
+      48,
+      0,
+      16,
+      16
+    ],
+    "glow_pink": [
+      64,
+      0,
+      16,
+      16
+    ],
+    "sweat_heart": [
+      80,
+      0,
+      16,
+      16
+    ],
+    "rope": [
+      96,
+      0,
+      16,
+      16
+    ],
+    "coin_bag": [
+      112,
+      0,
+      16,
+      16
+    ],
+    "letter": [
+      128,
+      0,
+      16,
+      16
+    ],
+    "towel": [
+      144,
+      0,
+      16,
+      16
+    ],
+    "broom": [
+      160,
+      0,
+      16,
+      16
+    ],
+    "flower": [
+      176,
+      0,
+      16,
+      16
+    ]
+  },
+  "busts": {
+    "M01_V01": [
+      0,
+      0,
+      96,
+      96
+    ],
+    "M01_V02": [
+      96,
+      0,
+      96,
+      96
+    ],
+    "M01_V03": [
+      192,
+      0,
+      96,
+      96
+    ],
+    "M01_V04": [
+      288,
+      0,
+      96,
+      96
+    ],
+    "M02_V01": [
+      384,
+      0,
+      96,
+      96
+    ],
+    "M02_V02": [
+      480,
+      0,
+      96,
+      96
+    ],
+    "M02_V03": [
+      576,
+      0,
+      96,
+      96
+    ],
+    "M02_V04": [
+      0,
+      96,
+      96,
+      96
+    ],
+    "V01_V01": [
+      96,
+      96,
+      96,
+      96
+    ],
+    "V01_V02": [
+      192,
+      96,
+      96,
+      96
+    ],
+    "V01_V03": [
+      288,
+      96,
+      96,
+      96
+    ],
+    "V01_V04": [
+      384,
+      96,
+      96,
+      96
+    ],
+    "M03_V01": [
+      480,
+      96,
+      96,
+      96
+    ],
+    "M03_V02": [
+      576,
+      96,
+      96,
+      96
+    ],
+    "M03_V03": [
+      0,
+      192,
+      96,
+      96
+    ],
+    "M03_V04": [
+      96,
+      192,
+      96,
+      96
+    ],
+    "M15_V01": [
+      192,
+      192,
+      96,
+      96
+    ],
+    "M15_V02": [
+      288,
+      192,
+      96,
+      96
+    ],
+    "M15_V03": [
+      384,
+      192,
+      96,
+      96
+    ],
+    "M15_V04": [
+      480,
+      192,
+      96,
+      96
+    ],
+    "G01_V01": [
+      576,
+      192,
+      96,
+      96
+    ],
+    "G01_V02": [
+      0,
+      288,
+      96,
+      96
+    ],
+    "G01_V03": [
+      96,
+      288,
+      96,
+      96
+    ],
+    "G01_V04": [
+      192,
+      288,
+      96,
+      96
+    ],
+    "P_M_V01": [
+      288,
+      288,
+      96,
+      96
+    ],
+    "P_F_V01": [
+      384,
+      288,
+      96,
+      96
+    ]
+  },
+  "cutins": {
+    "M01_glow": [
+      0,
+      0,
+      320,
+      96
+    ],
+    "M02_tipsy": [
+      320,
+      0,
+      320,
+      96
+    ],
+    "V01_break": [
+      0,
+      96,
+      320,
+      96
+    ],
+    "V01_wall": [
+      320,
+      96,
+      320,
+      96
+    ],
+    "M03_wall": [
+      0,
+      192,
+      320,
+      96
+    ],
+    "M15_spark": [
+      320,
+      192,
+      320,
+      96
+    ],
+    "G01_tide": [
+      0,
+      288,
+      320,
+      96
+    ],
+    "G01_squirt": [
+      320,
+      288,
+      320,
+      96
+    ]
+  },
+  "files": {
+    "v03a/asset_manifest_03a.json": {
+      "bytes": 5128,
+      "sha256": "63b461bc070d80abecf7497cd3a0c2223e0b39e8fa4558690a6a3f174e2c28cb"
+    },
+    "v03a/attachments_16x16.webp": {
+      "bytes": 374,
+      "sha256": "df78d254eae139baa34a87d5c638919e1c5d8a3cfd7944d9faa9d45dda3bffc5"
+    },
+    "v03a/busts_atlas.webp": {
+      "bytes": 72788,
+      "sha256": "45004c34b279faaf92378b88a6c1e002eff623df69617d3597549a1608726534"
+    },
+    "v03a/chars_truepixel.json": {
+      "bytes": 11146,
+      "sha256": "2d23443c09f6737906ff355d3d4de0fb5c089581e74c41a3eea57017fc3d50b5"
+    },
+    "v03a/chars_truepixel.webp": {
+      "bytes": 60774,
+      "sha256": "4cc05fa4a15598ae59dd47a6722704bfad64bc753bf809c16f6508a66f122c3c"
+    },
+    "v03a/chars_truepixel_emit.webp": {
+      "bytes": 272,
+      "sha256": "b944111aaf7968ebc7026213e501676e83209d12491de1aa8e4f5f6bb4199bb9"
+    },
+    "v03a/citizens_paperdoll.webp": {
+      "bytes": 9210,
+      "sha256": "4fa75526c28c38ed35c2fc9a291c5273e737279c930b223c76a7fa3cce84776c"
+    },
+    "v03a/cutins_atlas.webp": {
+      "bytes": 48184,
+      "sha256": "8a77cdb32627d31db9a5646820629f1e8aa2149fedbd9ccde2b27c7f09eda0b6"
+    },
+    "v03a/templates_abc_36x52.png": {
+      "bytes": 826,
+      "sha256": "0f4dc9e3758e9c24106babde397f82ed6791203df4c8fcc245d4d24809a5d451"
+    },
+    "v03a/vista_silvergull.webp": {
+      "bytes": 2426,
+      "sha256": "4a2b6adaa7c83111152207899f8d2b512912fb87741aeaa9e222f5366e0a0bd0"
+    }
+  }
+}
