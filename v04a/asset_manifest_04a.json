@@ -1,0 +1,1019 @@
+{
+  "sets": [
+    {
+      "file": "scene/env_terrain_harbor.webp",
+      "y": 0,
+      "width": 986,
+      "height": 128,
+      "emit": false
+    },
+    {
+      "file": "scene/env_arch_exteriors.webp",
+      "y": 128,
+      "width": 730,
+      "height": 128,
+      "emit": false
+    },
+    {
+      "file": "scene/env_arch_exteriors_emit.webp",
+      "y": 128,
+      "width": 730,
+      "height": 128,
+      "emit": true
+    },
+    {
+      "file": "scene/env_interiors_cutaway.webp",
+      "y": 256,
+      "width": 452,
+      "height": 128,
+      "emit": false
+    },
+    {
+      "file": "scene/env_props_clutter.webp",
+      "y": 384,
+      "width": 1538,
+      "height": 128,
+      "emit": false
+    },
+    {
+      "file": "scene/env_props_clutter_emit.webp",
+      "y": 384,
+      "width": 1538,
+      "height": 128,
+      "emit": true
+    },
+    {
+      "file": "scene/env_vista_skycards.webp",
+      "y": 512,
+      "width": 1528,
+      "height": 160,
+      "emit": false
+    }
+  ],
+  "tiles": {
+    "flat": [
+      0,
+      0,
+      4,
+      4
+    ],
+    "road": [
+      6,
+      0,
+      96,
+      96
+    ],
+    "stone": [
+      104,
+      0,
+      96,
+      96
+    ],
+    "cobble": [
+      202,
+      0,
+      96,
+      96
+    ],
+    "slate": [
+      300,
+      0,
+      96,
+      96
+    ],
+    "grass": [
+      398,
+      0,
+      96,
+      96
+    ],
+    "wet": [
+      496,
+      0,
+      96,
+      96
+    ],
+    "marble": [
+      594,
+      0,
+      96,
+      96
+    ],
+    "garden": [
+      692,
+      0,
+      96,
+      96
+    ],
+    "sand": [
+      790,
+      0,
+      96,
+      96
+    ],
+    "wood": [
+      888,
+      0,
+      96,
+      96
+    ],
+    "tile": [
+      0,
+      128,
+      96,
+      96
+    ],
+    "blue": [
+      98,
+      128,
+      96,
+      96
+    ],
+    "wall": [
+      196,
+      128,
+      64,
+      64
+    ],
+    "window": [
+      262,
+      128,
+      28,
+      34
+    ],
+    "door": [
+      292,
+      128,
+      48,
+      72
+    ],
+    "arch": [
+      342,
+      128,
+      92,
+      80
+    ],
+    "clock": [
+      436,
+      128,
+      48,
+      48
+    ],
+    "guild": [
+      486,
+      128,
+      46,
+      72
+    ],
+    "stonework": [
+      534,
+      128,
+      96,
+      96
+    ],
+    "archedHole": [
+      632,
+      128,
+      96,
+      96
+    ],
+    "rug": [
+      0,
+      256,
+      112,
+      128
+    ],
+    "velvet": [
+      114,
+      256,
+      32,
+      88
+    ],
+    "cruets": [
+      148,
+      256,
+      72,
+      26
+    ],
+    "flames": [
+      222,
+      256,
+      32,
+      40
+    ],
+    "oakfloor": [
+      256,
+      256,
+      96,
+      96
+    ],
+    "forge": [
+      354,
+      256,
+      96,
+      32
+    ],
+    "lamp": [
+      0,
+      384,
+      24,
+      72
+    ],
+    "sign": [
+      26,
+      384,
+      42,
+      34
+    ],
+    "cask": [
+      70,
+      384,
+      22,
+      26
+    ],
+    "oak": [
+      94,
+      384,
+      96,
+      112
+    ],
+    "red": [
+      192,
+      384,
+      96,
+      112
+    ],
+    "pine": [
+      290,
+      384,
+      96,
+      112
+    ],
+    "shrub": [
+      388,
+      384,
+      96,
+      112
+    ],
+    "shade": [
+      486,
+      384,
+      64,
+      64
+    ],
+    "glow": [
+      552,
+      384,
+      64,
+      64
+    ],
+    "sail": [
+      618,
+      384,
+      82,
+      95
+    ],
+    "roses": [
+      702,
+      384,
+      54,
+      25
+    ],
+    "garland": [
+      758,
+      384,
+      96,
+      46
+    ],
+    "notices": [
+      856,
+      384,
+      60,
+      46
+    ],
+    "harvest": [
+      918,
+      384,
+      90,
+      30
+    ],
+    "fish": [
+      1010,
+      384,
+      96,
+      32
+    ],
+    "net": [
+      1108,
+      384,
+      32,
+      32
+    ],
+    "crate": [
+      1142,
+      384,
+      32,
+      32
+    ],
+    "pastries": [
+      1176,
+      384,
+      96,
+      32
+    ],
+    "vials": [
+      1274,
+      384,
+      96,
+      32
+    ],
+    "silk": [
+      1372,
+      384,
+      96,
+      32
+    ],
+    "pennant": [
+      1470,
+      384,
+      32,
+      32
+    ],
+    "lantern": [
+      1504,
+      384,
+      32,
+      32
+    ],
+    "fleet": [
+      0,
+      512,
+      496,
+      160
+    ],
+    "citadel": [
+      498,
+      512,
+      496,
+      160
+    ],
+    "coast": [
+      996,
+      512,
+      496,
+      160
+    ],
+    "gull": [
+      1494,
+      512,
+      32,
+      32
+    ]
+  },
+  "portraits": {
+    "NPC_01": {
+      "V01": "npc_portraits/NPC_01_V01.webp"
+    },
+    "NPC_02": {
+      "V01": "npc_portraits/NPC_02_V01.webp"
+    },
+    "NPC_03": {
+      "V01": "npc_portraits/NPC_03_V01.webp"
+    },
+    "NPC_04": {
+      "V01": "npc_portraits/NPC_04_V01.webp"
+    },
+    "NPC_05": {
+      "V01": "npc_portraits/NPC_05_V01.webp"
+    },
+    "NPC_06": {
+      "V01": "npc_portraits/NPC_06_V01.webp"
+    },
+    "NPC_07": {
+      "V01": "npc_portraits/NPC_07_V01.webp"
+    },
+    "NPC_08": {
+      "V01": "npc_portraits/NPC_08_V01.webp"
+    },
+    "NPC_09": {
+      "V01": "npc_portraits/NPC_09_V01.webp"
+    },
+    "NPC_10": {
+      "V01": "npc_portraits/NPC_10_V01.webp"
+    },
+    "NPC_11": {
+      "V01": "npc_portraits/NPC_11_V01.webp"
+    },
+    "NPC_12": {
+      "V01": "npc_portraits/NPC_12_V01.webp"
+    },
+    "NPC_13": {
+      "V01": "npc_portraits/NPC_13_V01.webp"
+    },
+    "NPC_14": {
+      "V01": "npc_portraits/NPC_14_V01.webp"
+    },
+    "NPC_15": {
+      "V01": "npc_portraits/NPC_15_V01.webp"
+    },
+    "NPC_16": {
+      "V01": "npc_portraits/NPC_16_V01.webp"
+    },
+    "NPC_17": {
+      "V01": "npc_portraits/NPC_17_V01.webp"
+    },
+    "NPC_18": {
+      "V01": "npc_portraits/NPC_18_V01.webp"
+    },
+    "NPC_19": {
+      "V01": "npc_portraits/NPC_19_V01.webp"
+    },
+    "NPC_20": {
+      "V01": "npc_portraits/NPC_20_V01.webp"
+    },
+    "NPC_21": {
+      "V01": "npc_portraits/NPC_21_V01.webp"
+    },
+    "NPC_22": {
+      "V01": "npc_portraits/NPC_22_V01.webp"
+    },
+    "NPC_23": {
+      "V01": "npc_portraits/NPC_23_V01.webp"
+    },
+    "NPC_24": {
+      "V01": "npc_portraits/NPC_24_V01.webp"
+    },
+    "G01": {
+      "V01": "portraits/G01_V01.webp",
+      "V02": "portraits/G01_V02.webp",
+      "V03": "portraits/G01_V03.webp",
+      "V04": "portraits/G01_V04.webp"
+    },
+    "M01": {
+      "V01": "portraits/M01_V01.webp",
+      "V02": "portraits/M01_V02.webp",
+      "V03": "portraits/M01_V03.webp",
+      "V04": "portraits/M01_V04.webp"
+    },
+    "M02": {
+      "V01": "portraits/M02_V01.webp",
+      "V02": "portraits/M02_V02.webp",
+      "V03": "portraits/M02_V03.webp",
+      "V04": "portraits/M02_V04.webp"
+    },
+    "M03": {
+      "V01": "portraits/M03_V01.webp",
+      "V02": "portraits/M03_V02.webp",
+      "V03": "portraits/M03_V03.webp",
+      "V04": "portraits/M03_V04.webp"
+    },
+    "M15": {
+      "V01": "portraits/M15_V01.webp",
+      "V02": "portraits/M15_V02.webp",
+      "V03": "portraits/M15_V03.webp",
+      "V04": "portraits/M15_V04.webp"
+    },
+    "N01": {
+      "V01": "portraits/N01_V01.webp"
+    },
+    "N02": {
+      "V01": "portraits/N02_V01.webp"
+    },
+    "P_F": {
+      "V01": "portraits/P_F_V01.webp",
+      "V02": "portraits/P_F_V02.webp",
+      "V03": "portraits/P_F_V03.webp",
+      "V04": "portraits/P_F_V04.webp"
+    },
+    "P_M": {
+      "V01": "portraits/P_M_V01.webp"
+    },
+    "V01": {
+      "V01": "portraits/V01_V01.webp",
+      "V02": "portraits/V01_V02.webp",
+      "V03": "portraits/V01_V03.webp",
+      "V04": "portraits/V01_V04.webp"
+    }
+  },
+  "maps": {
+    "world": "maps/world.webp",
+    "port_market": "maps/port_market.webp"
+  },
+  "music": {
+    "day": "audio/day.mp3",
+    "night": "audio/night.mp3"
+  },
+  "version": "04a-831e097dab",
+  "files": {
+    "H2/G01_damage_ecchi.webp": {
+      "tier": "zone_lazy",
+      "size": 3550,
+      "sha256": "436dba0f2672269138565d6c256334c976c5eda9eb3cab36e425593670286c04"
+    },
+    "H2/G01_parts_ecchi.webp": {
+      "tier": "zone_lazy",
+      "size": 21660,
+      "sha256": "5632fe596c58139cbb1938c26fb6c169baa5862febeed3e2b0a367608dfa9f3f"
+    },
+    "H2/M01_damage_ecchi.webp": {
+      "tier": "boot_core",
+      "size": 2902,
+      "sha256": "14b62a4c7d27802818b2eb85caefdb574d5b5a43ebcb07d25efd0112e76a7674"
+    },
+    "H2/M01_parts_ecchi.webp": {
+      "tier": "boot_core",
+      "size": 18054,
+      "sha256": "6bff21804a982b00ff126bf2b44e31b01eeaac7e555e8423e22e6bb380ee1422"
+    },
+    "H2/M02_damage_ecchi.webp": {
+      "tier": "boot_core",
+      "size": 2870,
+      "sha256": "d36b154d6763c13d3aaba97da6d09c24d3fb466b27b152eb265a90d213a5d1bd"
+    },
+    "H2/M02_parts_ecchi.webp": {
+      "tier": "boot_core",
+      "size": 17024,
+      "sha256": "a11adf46a01b71c46702fd4ec121c1e18e680fb27bf79df092cb46af07ecf43f"
+    },
+    "H2/M03_damage_ecchi.webp": {
+      "tier": "boot_core",
+      "size": 3262,
+      "sha256": "1271999f806e60044cbe3dcc2069184908a19379b12ea94156b8fc11895e9a34"
+    },
+    "H2/M03_parts_ecchi.webp": {
+      "tier": "boot_core",
+      "size": 20946,
+      "sha256": "88ca216404f9a00970d6c2af97e3db599bfa52bcf409c22e3e67aeb0c42945f4"
+    },
+    "H2/M15_damage_ecchi.webp": {
+      "tier": "boot_core",
+      "size": 2598,
+      "sha256": "82d28e66ba0c042ebbed1579187fbea283262f24a8bebd4a8f3c7bce81edb1a8"
+    },
+    "H2/M15_parts_ecchi.webp": {
+      "tier": "boot_core",
+      "size": 16546,
+      "sha256": "0546d5ad9fc0e6135182655d87efe11467a90bb9091eb63f1f9b3c0e8efa2776"
+    },
+    "H2/N01_parts.webp": {
+      "tier": "zone_lazy",
+      "size": 14548,
+      "sha256": "285faa0a6e13bde6a42674e0a77ace31c2b764449d3ad37c57ab7ac1ed9be218"
+    },
+    "H2/N02_parts.webp": {
+      "tier": "boot_core",
+      "size": 15412,
+      "sha256": "e5cd065146e2052738a2305d8eaa3638a6179a4ba500a35df64a84b79f0190c5"
+    },
+    "H2/P_F_damage_ecchi.webp": {
+      "tier": "zone_lazy",
+      "size": 3050,
+      "sha256": "00fe9e9231242b957a066242a290ac32fa4b168e5a2d5e3c4a8e9df5f3151f54"
+    },
+    "H2/P_F_parts_ecchi.webp": {
+      "tier": "zone_lazy",
+      "size": 18338,
+      "sha256": "caf7673c22301736063ff44a7eaa3e87f182baa3a8391be0a2517fa882f166d1"
+    },
+    "H2/P_M_parts.webp": {
+      "tier": "boot_core",
+      "size": 11372,
+      "sha256": "43a9cb77eea32aadeb07f2f3b91cf6e253b9d020a5eed0737233b4306fd0c366"
+    },
+    "H2/V01_damage_ecchi.webp": {
+      "tier": "zone_lazy",
+      "size": 2958,
+      "sha256": "8178338a26c33cbe8d1939a2c10d76955f7409ed91b4424d27ee764974f9cd12"
+    },
+    "H2/V01_parts_ecchi.webp": {
+      "tier": "zone_lazy",
+      "size": 18492,
+      "sha256": "ac8fc8a87aa28775ff207fc0e5f63e20aeead7dc37bde12565ff474bb5ff0293"
+    },
+    "citizens/citizens_24busts_atlas.webp": {
+      "tier": "boot_core",
+      "size": 328962,
+      "sha256": "cb87817a012708abaa6e9321cc7dd706d6b3aa91a1f70506d79d9d889729fbcb"
+    },
+    "citizens/citizens_24types_H2_atlas.webp": {
+      "tier": "boot_core",
+      "size": 501152,
+      "sha256": "b05112d2cc610ecb557e4891a371a351145ea850be03236d64b4feb08d274f9e"
+    },
+    "maps/port_market.webp": {
+      "tier": "zone_lazy",
+      "size": 949120,
+      "sha256": "b13801825dc8e715c557816f828e2799c92e50ddad2c65ad215aed47b83d0f93"
+    },
+    "maps/world.webp": {
+      "tier": "zone_lazy",
+      "size": 802886,
+      "sha256": "137fc98f24f354f720fd71ed353501355c2e7a6cf48450a79741bea9045dbc25"
+    },
+    "npc_portraits/NPC_01_V01.webp": {
+      "tier": "on_demand",
+      "size": 114016,
+      "sha256": "000941b739b401ff28eeb9dae68fd738e698cb1567a6fb4c769ee5d13d4d112d"
+    },
+    "npc_portraits/NPC_02_V01.webp": {
+      "tier": "on_demand",
+      "size": 135576,
+      "sha256": "5ee4b701f3cc7b53db004e7ae2f5400a3380a54f4797fe59913841d483c024d2"
+    },
+    "npc_portraits/NPC_03_V01.webp": {
+      "tier": "on_demand",
+      "size": 110578,
+      "sha256": "c5ac7478fb8608d73b21cb14b6ba906bc0aab49fa4a8ac60b6a28d68f0461423"
+    },
+    "npc_portraits/NPC_04_V01.webp": {
+      "tier": "on_demand",
+      "size": 140312,
+      "sha256": "ccd9695bd210e5c9bef3e4060e33dcc0ea62e3ef53f41ddcc1aeafc0f3addd20"
+    },
+    "npc_portraits/NPC_05_V01.webp": {
+      "tier": "on_demand",
+      "size": 117446,
+      "sha256": "513b99b29710d41d3540226dba2f646c4fcbbc729d775b36a813d2700eee7587"
+    },
+    "npc_portraits/NPC_06_V01.webp": {
+      "tier": "on_demand",
+      "size": 112904,
+      "sha256": "89f024c42a0cfd445cd0646c99a8d0255ee352f6c6d12cd2d05bc469154592bd"
+    },
+    "npc_portraits/NPC_07_V01.webp": {
+      "tier": "on_demand",
+      "size": 101302,
+      "sha256": "59ab2fead185af707cb6821c3f49c16063da5600ca6ded95f04fd73655f990d6"
+    },
+    "npc_portraits/NPC_08_V01.webp": {
+      "tier": "on_demand",
+      "size": 137942,
+      "sha256": "5ac80cf09f6b26c860999d674ddff95ffaf766842c7e71029fa0ead92160461f"
+    },
+    "npc_portraits/NPC_09_V01.webp": {
+      "tier": "on_demand",
+      "size": 91298,
+      "sha256": "4192afb33c31e2307075b267ce37d1e3bd636ce926afd6b5afaaa6b8505a1fa9"
+    },
+    "npc_portraits/NPC_10_V01.webp": {
+      "tier": "on_demand",
+      "size": 126922,
+      "sha256": "fdf63620315d44a53e17d116ce486806fa9bcca86a7a6b5e800516441911e114"
+    },
+    "npc_portraits/NPC_11_V01.webp": {
+      "tier": "on_demand",
+      "size": 138790,
+      "sha256": "a49172bb84dfe970e05df852119cdf1bff863c63db04f428dfc77f97f5dc5204"
+    },
+    "npc_portraits/NPC_12_V01.webp": {
+      "tier": "on_demand",
+      "size": 112038,
+      "sha256": "249e2e43b96bc70ce4fa91696796bf523bb2f92d21e307cd929c7612dbc2ab5e"
+    },
+    "npc_portraits/NPC_13_V01.webp": {
+      "tier": "on_demand",
+      "size": 117566,
+      "sha256": "d2a549f6b7be71455f1462f4ce6a4d8d4d64a030c12fa6f7a7adbbe77aa8fcd6"
+    },
+    "npc_portraits/NPC_14_V01.webp": {
+      "tier": "on_demand",
+      "size": 167896,
+      "sha256": "84fd3938e1d8b2ad469bde163803435279034070a72a27a60ceda7f8613ad950"
+    },
+    "npc_portraits/NPC_15_V01.webp": {
+      "tier": "on_demand",
+      "size": 111350,
+      "sha256": "2627761dba8f643dd98223d8ec562e00671bc9eba6b170125b77624defeaf488"
+    },
+    "npc_portraits/NPC_16_V01.webp": {
+      "tier": "on_demand",
+      "size": 119030,
+      "sha256": "ae5da9c3b052f0ed28626589a43583c6ccc37000ec8ce337896ae17c2cfbabaf"
+    },
+    "npc_portraits/NPC_17_V01.webp": {
+      "tier": "on_demand",
+      "size": 132312,
+      "sha256": "f0b69a11ed70852dcd972345deaafbf95fc9ec01808411fe0f7e5a7e15ebcb47"
+    },
+    "npc_portraits/NPC_18_V01.webp": {
+      "tier": "on_demand",
+      "size": 124246,
+      "sha256": "f9b202df080c17e3e528573eb85a73af65edc8ebd8a0bcd59c38552adb4c1de8"
+    },
+    "npc_portraits/NPC_19_V01.webp": {
+      "tier": "on_demand",
+      "size": 148766,
+      "sha256": "6eb348807a9877cf854c0ef5fddbb570443f22f6aaa1deca1e3341f7f29fb2f0"
+    },
+    "npc_portraits/NPC_20_V01.webp": {
+      "tier": "on_demand",
+      "size": 109752,
+      "sha256": "2d4e67af23e80d108bb949190225509dfc1db217da24ce8db1a7794ab6541437"
+    },
+    "npc_portraits/NPC_21_V01.webp": {
+      "tier": "on_demand",
+      "size": 113382,
+      "sha256": "6a5111c1ab316e81b1b3fe71bca0572c14a076e1378bd63102533f1603382730"
+    },
+    "npc_portraits/NPC_22_V01.webp": {
+      "tier": "on_demand",
+      "size": 132454,
+      "sha256": "505bc34dc5f8d357bc73157bb0bf7b2d106849c15e2fdc4b77f2db3c7c29d11b"
+    },
+    "npc_portraits/NPC_23_V01.webp": {
+      "tier": "on_demand",
+      "size": 107188,
+      "sha256": "bcbd508036774c62d0456217b6160e5127760f26a03d3926858e621e7e6c73a2"
+    },
+    "npc_portraits/NPC_24_V01.webp": {
+      "tier": "on_demand",
+      "size": 100730,
+      "sha256": "cef11f02678b14ff932b575a3275ad229e4f18f081da13a5dda628841dcc3bbd"
+    },
+    "portraits/G01_V01.webp": {
+      "tier": "on_demand",
+      "size": 115270,
+      "sha256": "28484d0f56cfe1d7a53690d9415a3e17aca74d5a514e4cb590b1f38810a54014"
+    },
+    "portraits/G01_V02.webp": {
+      "tier": "on_demand",
+      "size": 105634,
+      "sha256": "2dec48beaa676be5e21916d9f69eabfc0fd715ed16da18de8347861de93a6282"
+    },
+    "portraits/G01_V03.webp": {
+      "tier": "on_demand",
+      "size": 117758,
+      "sha256": "3ef0ccf1f8ca04293747e512eb36f6a1e4a078d3929610ba3903781661c6c42c"
+    },
+    "portraits/G01_V04.webp": {
+      "tier": "on_demand",
+      "size": 102236,
+      "sha256": "de9208fce67a714bfdc6e75454403e42da02f420da285828aeeccfe6917e81fa"
+    },
+    "portraits/M01_V01.webp": {
+      "tier": "on_demand",
+      "size": 88942,
+      "sha256": "85d16fa06460343ea2f6b8e3cd7fd98476013ae5455c4396aeee3bd8db60623a"
+    },
+    "portraits/M01_V02.webp": {
+      "tier": "on_demand",
+      "size": 96018,
+      "sha256": "de173403ce3a21dd55510923928d257146c266f19f6eddcce9b14713cf13d2c9"
+    },
+    "portraits/M01_V03.webp": {
+      "tier": "on_demand",
+      "size": 92618,
+      "sha256": "921d2ff2ddb0033d3362e385329e9e48172ca2d11f8772da1daa002c8498ca5d"
+    },
+    "portraits/M01_V04.webp": {
+      "tier": "on_demand",
+      "size": 77386,
+      "sha256": "1eb3fe1d4b3e8e2981057e6ca9ff2e9fcec193bd84a425a7f0732fe31cf15a23"
+    },
+    "portraits/M02_V01.webp": {
+      "tier": "on_demand",
+      "size": 104300,
+      "sha256": "e809af81b9eff6d110d3e666d1150892766d59cd404a1288e7652c3ebd224cf0"
+    },
+    "portraits/M02_V02.webp": {
+      "tier": "on_demand",
+      "size": 97358,
+      "sha256": "89e6f3e466955ca53df496593e6e05a662d8d8b7455f7b34f4103110e188d5f5"
+    },
+    "portraits/M02_V03.webp": {
+      "tier": "on_demand",
+      "size": 79782,
+      "sha256": "93694d94bd376f19fdb1a5707a48a9b055666bdb6e885751e926758845370a92"
+    },
+    "portraits/M02_V04.webp": {
+      "tier": "on_demand",
+      "size": 92778,
+      "sha256": "10b1bc0c619ae51ee41193122d2dd9cc69ae73b3f75e8e46a2dfd70e513eeab1"
+    },
+    "portraits/M03_V01.webp": {
+      "tier": "on_demand",
+      "size": 82844,
+      "sha256": "250ce9e032362bc37973db164100856469882e47bad5bd8dcaed0f5f8962b4e2"
+    },
+    "portraits/M03_V02.webp": {
+      "tier": "on_demand",
+      "size": 62504,
+      "sha256": "da73eed53026486f1727346dd88e3c68293f07adfa58cae3bdb7a9f1205dec13"
+    },
+    "portraits/M03_V03.webp": {
+      "tier": "on_demand",
+      "size": 98480,
+      "sha256": "08101426c06f748ab01ca0642241f024ae7a339bd546f4f834ec8a45a8e9b544"
+    },
+    "portraits/M03_V04.webp": {
+      "tier": "on_demand",
+      "size": 83840,
+      "sha256": "fbd229288202aaa777413127097a8de97b2324fe59abf9e50257f8415bc03167"
+    },
+    "portraits/M15_V01.webp": {
+      "tier": "on_demand",
+      "size": 88498,
+      "sha256": "40bef29bfae86bd89c91cd981621294f253141b4493f624d8675586ac41d6036"
+    },
+    "portraits/M15_V02.webp": {
+      "tier": "on_demand",
+      "size": 63690,
+      "sha256": "3aaade4f50388b0d18b74206b2799561740ba60a866a204c18c4497c51635a12"
+    },
+    "portraits/M15_V03.webp": {
+      "tier": "on_demand",
+      "size": 83186,
+      "sha256": "b14b252687e675e8b317598d15ad5abd93bbebf5069a503e1b1d314cf31e8f9d"
+    },
+    "portraits/M15_V04.webp": {
+      "tier": "on_demand",
+      "size": 86430,
+      "sha256": "da0e7ee66d4c3a5b6e1a4da6ddc45e98bdf747444fa28e06c2d79d933946ec75"
+    },
+    "portraits/N01_V01.webp": {
+      "tier": "on_demand",
+      "size": 127268,
+      "sha256": "4156fb9802e04d3351859ffdde4d9b374bcbbe79c450658afee7c69fa453f396"
+    },
+    "portraits/N02_V01.webp": {
+      "tier": "on_demand",
+      "size": 130114,
+      "sha256": "d822a86c6b3ee625afb6f7c5bcf985496de9e7e2abb51132cf9e10c65be2a5a0"
+    },
+    "portraits/P_F_V01.webp": {
+      "tier": "on_demand",
+      "size": 96238,
+      "sha256": "344714838f3ea1cfcf98c62a7fbed79a41efab14083f568d0833c1550276797d"
+    },
+    "portraits/P_F_V02.webp": {
+      "tier": "on_demand",
+      "size": 126176,
+      "sha256": "b3839314a609046852775aa20c3f93afb3dfb5aade0a97a62a61e04d0d58c549"
+    },
+    "portraits/P_F_V03.webp": {
+      "tier": "on_demand",
+      "size": 96906,
+      "sha256": "4b3a9c63ee4e214963015af1e25bb1e5369c311e08d0e0a73cee23764646931b"
+    },
+    "portraits/P_F_V04.webp": {
+      "tier": "on_demand",
+      "size": 90544,
+      "sha256": "82c570e7fb46f3a6dc2b1c489bc439d79ee5e0ea98da327c3b85d7222cb7f0d3"
+    },
+    "portraits/P_M_V01.webp": {
+      "tier": "on_demand",
+      "size": 68624,
+      "sha256": "bb212c88dddf46ab8067e9ba825e05741fc2f9230d2fdca36c4907e82e88d2a0"
+    },
+    "portraits/V01_V01.webp": {
+      "tier": "on_demand",
+      "size": 110592,
+      "sha256": "6982ab386cdd47b2c7db96224f6fdbe572b63946e264cf7d8d336623be7f612d"
+    },
+    "portraits/V01_V02.webp": {
+      "tier": "on_demand",
+      "size": 124662,
+      "sha256": "678821fa2b96c8c89d5bfa3adc490086050155c4dd03ffd14099569162ebbfaf"
+    },
+    "portraits/V01_V03.webp": {
+      "tier": "on_demand",
+      "size": 63610,
+      "sha256": "939fe93747964c90e1a6b7fb5f83b880bfb253af625222aa34a31a2e1f20a4a2"
+    },
+    "portraits/V01_V04.webp": {
+      "tier": "on_demand",
+      "size": 76262,
+      "sha256": "834adc71d5e2901a15725e72a831d668a1bdb36cb50e70bd5135c3e838987d36"
+    },
+    "scene/env_arch_exteriors.webp": {
+      "tier": "boot_core",
+      "size": 43228,
+      "sha256": "12809e8babaa6e2995a367ef47b089d7897faa976294600ef67b794da82eb259"
+    },
+    "scene/env_arch_exteriors_emit.webp": {
+      "tier": "boot_core",
+      "size": 404,
+      "sha256": "bf98a2726a0cc7d229a2872ba63db919c67fc25685cd0d2d2b006b1798c71e2d"
+    },
+    "scene/env_interiors_cutaway.webp": {
+      "tier": "boot_core",
+      "size": 17050,
+      "sha256": "30a513ef30367ba68f76e2285001c7440ac30f96b80429a4606790fb3ed4413e"
+    },
+    "scene/env_props_clutter.webp": {
+      "tier": "boot_core",
+      "size": 36266,
+      "sha256": "4c0b08a961e9fabfc6a65bf67c6f07c29f28fd88522f3f9c6f170599244b31f1"
+    },
+    "scene/env_props_clutter_emit.webp": {
+      "tier": "boot_core",
+      "size": 978,
+      "sha256": "d6cb039e465660a499a9599fbebb9a579010c380bf07a28a804398d7b67edb51"
+    },
+    "scene/env_terrain_harbor.webp": {
+      "tier": "boot_core",
+      "size": 72912,
+      "sha256": "63dbe3d0f2d029b99e9fc1d94323e1904ffd49fde95a828eea962a9db758cee6"
+    },
+    "scene/env_vista_skycards.webp": {
+      "tier": "boot_core",
+      "size": 15238,
+      "sha256": "0c76611ac17b0878ce87c9b051d71808bc69e769d66e1cb2a4d78bbf13992618"
+    }
+  },
+  "tiers": {
+    "boot_core": [
+      "H2/M01_damage_ecchi.webp",
+      "H2/M01_parts_ecchi.webp",
+      "H2/M02_damage_ecchi.webp",
+      "H2/M02_parts_ecchi.webp",
+      "H2/M03_damage_ecchi.webp",
+      "H2/M03_parts_ecchi.webp",
+      "H2/M15_damage_ecchi.webp",
+      "H2/M15_parts_ecchi.webp",
+      "H2/N02_parts.webp",
+      "H2/P_M_parts.webp",
+      "citizens/citizens_24busts_atlas.webp",
+      "citizens/citizens_24types_H2_atlas.webp",
+      "scene/env_arch_exteriors.webp",
+      "scene/env_arch_exteriors_emit.webp",
+      "scene/env_interiors_cutaway.webp",
+      "scene/env_props_clutter.webp",
+      "scene/env_props_clutter_emit.webp",
+      "scene/env_terrain_harbor.webp",
+      "scene/env_vista_skycards.webp"
+    ],
+    "zone_lazy": [
+      "H2/G01_damage_ecchi.webp",
+      "H2/G01_parts_ecchi.webp",
+      "H2/N01_parts.webp",
+      "H2/P_F_damage_ecchi.webp",
+      "H2/P_F_parts_ecchi.webp",
+      "H2/V01_damage_ecchi.webp",
+      "H2/V01_parts_ecchi.webp",
+      "maps/port_market.webp",
+      "maps/world.webp"
+    ],
+    "on_demand": [
+      "npc_portraits/NPC_01_V01.webp",
+      "npc_portraits/NPC_02_V01.webp",
+      "npc_portraits/NPC_03_V01.webp",
+      "npc_portraits/NPC_04_V01.webp",
+      "npc_portraits/NPC_05_V01.webp",
+      "npc_portraits/NPC_06_V01.webp",
+      "npc_portraits/NPC_07_V01.webp",
+      "npc_portraits/NPC_08_V01.webp",
+      "npc_portraits/NPC_09_V01.webp",
+      "npc_portraits/NPC_10_V01.webp",
+      "npc_portraits/NPC_11_V01.webp",
+      "npc_portraits/NPC_12_V01.webp",
+      "npc_portraits/NPC_13_V01.webp",
+      "npc_portraits/NPC_14_V01.webp",
+      "npc_portraits/NPC_15_V01.webp",
+      "npc_portraits/NPC_16_V01.webp",
+      "npc_portraits/NPC_17_V01.webp",
+      "npc_portraits/NPC_18_V01.webp",
+      "npc_portraits/NPC_19_V01.webp",
+      "npc_portraits/NPC_20_V01.webp",
+      "npc_portraits/NPC_21_V01.webp",
+      "npc_portraits/NPC_22_V01.webp",
+      "npc_portraits/NPC_23_V01.webp",
+      "npc_portraits/NPC_24_V01.webp",
+      "portraits/G01_V01.webp",
+      "portraits/G01_V02.webp",
+      "portraits/G01_V03.webp",
+      "portraits/G01_V04.webp",
+      "portraits/M01_V01.webp",
+      "portraits/M01_V02.webp",
+      "portraits/M01_V03.webp",
+      "portraits/M01_V04.webp",
+      "portraits/M02_V01.webp",
+      "portraits/M02_V02.webp",
+      "portraits/M02_V03.webp",
+      "portraits/M02_V04.webp",
+      "portraits/M03_V01.webp",
+      "portraits/M03_V02.webp",
+      "portraits/M03_V03.webp",
+      "portraits/M03_V04.webp",
+      "portraits/M15_V01.webp",
+      "portraits/M15_V02.webp",
+      "portraits/M15_V03.webp",
+      "portraits/M15_V04.webp",
+      "portraits/N01_V01.webp",
+      "portraits/N02_V01.webp",
+      "portraits/P_F_V01.webp",
+      "portraits/P_F_V02.webp",
+      "portraits/P_F_V03.webp",
+      "portraits/P_F_V04.webp",
+      "portraits/P_M_V01.webp",
+      "portraits/V01_V01.webp",
+      "portraits/V01_V02.webp",
+      "portraits/V01_V03.webp",
+      "portraits/V01_V04.webp"
+    ],
+    "audio_local_or_licensed": [
+      "audio/day.mp3",
+      "audio/night.mp3"
+    ]
+  }
+}
